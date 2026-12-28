@@ -1,1 +1,78 @@
 
+ 
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CANLI GOL AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#080d0a;
+  color:#ffffff;
+  font-family:Arial,sans-serif;
+}
+header{
+  background:#111c15;
+  padding:22px;
+  border-bottom:2px solid #32e875;
+}
+h1{
+  color:#32e875;
+  margin:0;
+  font-size:26px;
+}
+p{color:#9aafa0}
+main{padding:16px;max-width:900px;margin:auto}
+.card{
+  background:#121c16;
+  border:1px solid #294433;
+  border-radius:15px;
+  padding:18px;
+  margin-bottom:15px;
+}
+button{
+  background:#32e875;
+  color:#07130a;
+  border:0;
+  border-radius:10px;
+  padding:14px;
+  width:100%;
+  font-weight:bold;
+  font-size:16px;
+}
+.live{color:#32e875}
+small{color:#9aafa0}
+</style>
+</head>
+<body>
+<header>
+<h1>⚽ CANLI GOL AI</h1>
+<p>İstatistik destekli gol analiz sistemi</p>
+</header>
+<main>
+<div class="card">
+<h2 class="live">● Canlı maçlar</h2>
+<p id="status">Veri bağlantısı henüz kurulmadı.</p>
+<button onclick="refresh()">Maçları yenile</button>
+</div>
+<div class="card">
+<h3>Gol tahmin motoru</h3>
+<p>İlk yarı kalan gol</p>
+<p>Maç sonucu 2,5 üst</p>
+<p>Maç sonucu 3,5 üst</p>
+<p>Kalan sürede gol beklentisi</p>
+<small>Bahis oranları kullanılmaz.</small>
+</div>
+<div id="matches"></div>
+</main>
+<script>
+function refresh(){
+ document.getElementById("status").textContent=
+ "Canlı API bağlantısı henüz yapılandırılmadı.";
+}
+</script>
+</body>
+</html>
